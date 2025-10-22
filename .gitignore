@@ -1,0 +1,61 @@
+# Source documents (RAG application data)
+source_documents/*
+!source_documents/.gitkeep
+
+# Docker volumes and data
+postgres_data/
+volumes/
+data/
+database/data/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# Logs
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.sublime-workspace
+*.sublime-project
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Security and sensitive files
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+secrets.json
+
+# Backup files
+*.bak
+*.backup
+
+# GitHub assets (screenshots, etc.) - keep these
+!.github/
+!.github/**

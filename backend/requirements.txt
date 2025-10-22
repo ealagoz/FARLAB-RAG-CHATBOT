@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+psycopg2-binary
+SQLAlchemy
+pgvector
+sentence-transformers
+langchain
+unstructured[all-docs]
+python-dotenv
+pydantic-settings
+httpx
